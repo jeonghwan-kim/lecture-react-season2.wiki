@@ -1,1 +1,1 @@
-Welcome to the lecture-react-season2 wiki!
+[요구사항](/요구사항)
