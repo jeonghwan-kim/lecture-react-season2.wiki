@@ -1,1 +1,1 @@
-[요구사항](/요구사항)
+[요구사항](https://github.com/jeonghwan-kim/lecture-react-season2/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
